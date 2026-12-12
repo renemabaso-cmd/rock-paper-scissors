@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rock Paper Scissors | Rene A. Mabaso</title><meta name="description" content="Play rock paper scissors against the computer with score tracking, win streaks and confetti.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@0,700;0,800;1,800&family=Manrope:wght@600;700;800&family=Inter:wght@400;500;600&display=swap" media="print" onload="this.media='all'"><noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@0,700;0,800;1,800&family=Manrope:wght@600;700;800&family=Inter:wght@400;500;600&display=swap"></noscript>
+<link rel="stylesheet" href="style.css"></head><body>
+<header class="top"><a class="back" href="https://renemabaso-cmd.github.io/curriculum-vitae/#projects">← Back to CV</a><span class="by">Rene A. Mabaso · BSIT, University of Northwestern Mindanao</span><button class="btn" id="theme" aria-label="Change theme">🎨</button><button class="btn" id="snd" aria-label="Toggle sound" aria-pressed="false">🔊</button></header>
+<main class="stage"><h1>Rock Paper Scissors</h1><p class="lead">Hero vs Villain! Pick a move and watch the lightning clash in a 3D arena. Wins strike the villain and set off confetti, losses shake the screen, and your last ten rounds are tracked below.</p>
+<div class="pb" id="pb"><canvas id="cf"></canvas><div class="hbar"><span class="emb">🛡️</span><b>Hero Showdown</b><i class="led"></i></div>
+<div class="score"><div><small>Hero</small><b id="sy">0</b></div><div><small>Draws</small><b id="sd">0</b></div><div><small>Villain</small><b id="sc">0</b></div><div><small>Streak</small><b id="ss">0</b></div></div>
+<div class="arena"><div class="side"><div class="pick idle" id="py">?</div><em>Hero</em></div><span>VS</span><div class="side"><div class="pick idle" id="pc">?</div><em>Villain</em></div><div class="pow" id="pw"></div></div>
+<div class="res" id="rr" aria-live="polite">Choose your move</div><div class="dots" id="dt"></div>
+<div class="moves" id="mv"><button class="btn" data-m="0"><span>✊</span>Rock</button><button class="btn" data-m="1"><span>✋</span>Paper</button><button class="btn" data-m="2"><span>✌️</span>Scissors</button></div>
+<button class="btn" id="rst">Reset score</button></div>
+<div class="feat"><span>🔥 Win streak</span><span>🎊 Confetti</span><span>📊 Score</span><span>⚡ Lightning</span><span>HTML · CSS · JavaScript</span></div></main>
+<footer>Part of the CV of <a href="https://renemabaso-cmd.github.io/curriculum-vitae/#projects">Rene A. Mabaso</a> · <a href="https://github.com/renemabaso-cmd/rock-paper-scissors" target="_blank" rel="noopener">Source code on GitHub</a> · <a href="mailto:mabasorene666@gmail.com">Contact</a></footer>
+<div id="toast" role="status"></div>
+<script defer src="sounds.js"></script><script defer src="script.js"></script></body></html>
